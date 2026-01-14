@@ -1,6 +1,10 @@
 name: build-containers
 
-on: [push]
+on:
+  push:
+    paths:
+      - docker-bake.hcl
+      - Dockerfile
 
 jobs:
   build-oci-containers:
